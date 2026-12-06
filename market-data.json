@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T18:27:47Z",
+  "generated_at": "2026-12-06T00:27:12Z",
   "refresh_policy": "GitHub Actions target cadence 5 minutes. GitHub scheduled runs can be delayed; UI marks ETF/FX quotes stale when their market timestamp exceeds 15 minutes.",
   "dynamic_source_note": "Yahoo Finance chart endpoint is an unofficial market-data source and may be delayed or unavailable. Daily change uses the previous completed daily close; YTD uses the previous calendar year's final close. VIX is separately labeled because the public Yahoo/Cboe value can itself be delayed around 15 minutes.",
   "quotes": {
@@ -4137,19 +4137,19 @@
       "symbol": "KRW=X",
       "name": "USD/KRW",
       "currency": "KRW",
-      "price": 1318.07995605,
+      "price": 1322.69995117,
       "previous_close": 1325.57995605,
       "previous_close_date": "2026-12-03",
       "previous_close_source": "previous_completed_daily_close",
-      "change": -7.5,
-      "change_pct": -0.56579,
+      "change": -2.88000488,
+      "change_pct": -0.217264,
       "high_52w": 1587.69995117,
       "low_52w": 1313.04003906,
-      "from_52w_high_pct": -16.981798,
+      "from_52w_high_pct": -16.690811,
       "ytd_base_price": 1437.91003418,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": -8.333628,
-      "market_time": "2026-12-04T22:25:00Z",
+      "ytd_price_return_pct": -8.012329,
+      "market_time": "2026-12-04T23:59:00Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
         {
