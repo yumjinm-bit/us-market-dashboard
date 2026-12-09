@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-08T15:52:43Z",
+  "generated_at": "2026-12-09T01:31:32Z",
   "refresh_policy": "GitHub Actions target cadence 5 minutes. GitHub scheduled runs can be delayed; UI marks ETF/FX quotes stale when their market timestamp exceeds 15 minutes.",
   "dynamic_source_note": "Yahoo Finance chart endpoint is an unofficial market-data source and may be delayed or unavailable. Daily change uses the previous completed daily close; YTD uses the previous calendar year's final close. VIX is separately labeled because the public Yahoo/Cboe value can itself be delayed around 15 minutes.",
   "quotes": {
@@ -9,25 +9,21 @@
       "symbol": "VOO",
       "name": "Vanguard S&P 500 ETF",
       "currency": "USD",
-      "price": 662.83251953,
+      "price": 663.83,
       "previous_close": 662.89001465,
       "previous_close_date": "2026-12-07",
       "previous_close_source": "previous_completed_daily_close",
-      "change": -0.05749512,
-      "change_pct": -0.008673,
+      "change": 0.93998535,
+      "change_pct": 0.141801,
       "high_52w": 718.4699707,
       "low_52w": 578.46002197,
-      "from_52w_high_pct": -7.74388,
+      "from_52w_high_pct": -7.605046,
       "ytd_base_price": 627.13000488,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": 5.693001,
-      "market_time": "2026-12-08T15:52:38Z",
+      "ytd_price_return_pct": 5.852055,
+      "market_time": "2026-12-09T00:55:45Z",
       "exchange_timezone": "America/New_York",
       "history_1y": [
-        {
-          "t": 1765204200,
-          "c": 628.60998535
-        },
         {
           "t": 1765290600,
           "c": 628.09997559
@@ -1030,7 +1026,7 @@
         },
         {
           "t": 1796740200,
-          "c": 662.83251953
+          "c": 665.88000488
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -1041,25 +1037,21 @@
       "symbol": "QQQM",
       "name": "Invesco NASDAQ 100 ETF",
       "currency": "USD",
-      "price": 266.1000061,
+      "price": 266.41,
       "previous_close": 265.26998901,
       "previous_close_date": "2026-12-07",
       "previous_close_source": "previous_completed_daily_close",
-      "change": 0.83001709,
-      "change_pct": 0.312895,
+      "change": 1.14001099,
+      "change_pct": 0.429755,
       "high_52w": 314.11499023,
       "low_52w": 228.75,
-      "from_52w_high_pct": -15.285798,
+      "from_52w_high_pct": -15.18711,
       "ytd_base_price": 252.91999817,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": 5.211137,
-      "market_time": "2026-12-08T15:52:35Z",
+      "ytd_price_return_pct": 5.333703,
+      "market_time": "2026-12-09T00:59:22Z",
       "exchange_timezone": "America/New_York",
       "history_1y": [
-        {
-          "t": 1765204200,
-          "c": 257.02999878
-        },
         {
           "t": 1765290600,
           "c": 257.3500061
@@ -2059,10 +2051,6 @@
         {
           "t": 1796653800,
           "c": 265.26998901
-        },
-        {
-          "t": 1796740200,
-          "c": 266.1000061
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -2073,25 +2061,21 @@
       "symbol": "SCHD",
       "name": "Schwab U.S. Dividend Equity ETF",
       "currency": "USD",
-      "price": 35.50500107,
+      "price": 35.5141,
       "previous_close": 35.47000122,
       "previous_close_date": "2026-12-07",
       "previous_close_source": "previous_completed_daily_close",
-      "change": 0.03499985,
-      "change_pct": 0.098675,
+      "change": 0.04409878,
+      "change_pct": 0.124327,
       "high_52w": 36.38000107,
       "low_52w": 27.20999908,
-      "from_52w_high_pct": -2.405168,
+      "from_52w_high_pct": -2.380157,
       "ytd_base_price": 27.43000031,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": 29.438573,
-      "market_time": "2026-12-08T15:52:39Z",
+      "ytd_price_return_pct": 29.471745,
+      "market_time": "2026-12-09T00:59:21Z",
       "exchange_timezone": "America/New_York",
       "history_1y": [
-        {
-          "t": 1765204200,
-          "c": 27.57999992
-        },
         {
           "t": 1765290600,
           "c": 27.45999908
@@ -3094,7 +3078,7 @@
         },
         {
           "t": 1796740200,
-          "c": 35.50500107
+          "c": 35.56999969
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -3105,19 +3089,19 @@
       "symbol": "^VIX",
       "name": "CBOE Volatility Index",
       "currency": "USD",
-      "price": 22.70999908,
+      "price": 21.82999992,
       "previous_close": 23.26000023,
       "previous_close_date": "2026-12-07",
       "previous_close_source": "previous_completed_daily_close",
-      "change": -0.55000114,
-      "change_pct": -2.364579,
+      "change": -1.43000031,
+      "change_pct": -6.147895,
       "high_52w": 40.02999878,
       "low_52w": 13.38000011,
-      "from_52w_high_pct": -43.26755,
+      "from_52w_high_pct": -45.465899,
       "ytd_base_price": 14.94999981,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": 51.90635,
-      "market_time": "2026-12-08T15:37:31Z",
+      "ytd_price_return_pct": 46.020068,
+      "market_time": "2026-12-08T21:15:00Z",
       "exchange_timezone": "America/Chicago",
       "history_1y": [
         {
@@ -4138,7 +4122,7 @@
         },
         {
           "t": 1796716800,
-          "c": 22.70999908
+          "c": 21.82999992
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -4149,25 +4133,21 @@
       "symbol": "KRW=X",
       "name": "USD/KRW",
       "currency": "KRW",
-      "price": 1320.18005371,
-      "previous_close": 1315.91003418,
-      "previous_close_date": "2026-12-07",
+      "price": 1319.57995605,
+      "previous_close": 1311.70996094,
+      "previous_close_date": "2026-12-08",
       "previous_close_source": "previous_completed_daily_close",
-      "change": 4.27001953,
-      "change_pct": 0.324492,
+      "change": 7.86999512,
+      "change_pct": 0.59998,
       "high_52w": 1587.69995117,
       "low_52w": 1308.56005859,
-      "from_52w_high_pct": -16.849525,
+      "from_52w_high_pct": -16.887321,
       "ytd_base_price": 1437.91003418,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": -8.187576,
-      "market_time": "2026-12-08T15:52:38Z",
+      "ytd_price_return_pct": -8.22931,
+      "market_time": "2026-12-09T01:31:29Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
-        {
-          "t": 1765152000,
-          "c": 1471.81005859
-        },
         {
           "t": 1765238400,
           "c": 1468.51000977
@@ -5202,7 +5182,11 @@
         },
         {
           "t": 1796688000,
-          "c": 1320.18005371
+          "c": 1311.70996094
+        },
+        {
+          "t": 1796774400,
+          "c": 1319.57995605
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -5213,25 +5197,21 @@
       "symbol": "JPYKRW=X",
       "name": "JPY/KRW",
       "currency": "KRW",
-      "price": 819.200039,
-      "previous_close": 818.834972,
-      "previous_close_date": "2026-12-07",
+      "price": 818.099976,
+      "previous_close": 818.122005,
+      "previous_close_date": "2026-12-08",
       "previous_close_source": "previous_completed_daily_close",
-      "change": 0.365067,
-      "change_pct": 0.044584,
+      "change": -0.02203,
+      "change_pct": -0.002693,
       "high_52w": 977.259159,
       "low_52w": 815.139866,
-      "from_52w_high_pct": -16.173716,
+      "from_52w_high_pct": -16.286282,
       "ytd_base_price": 919.34967,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": -10.89353,
-      "market_time": "2026-12-08T15:48:12Z",
+      "ytd_price_return_pct": -11.013187,
+      "market_time": "2026-12-09T01:28:09Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
-        {
-          "t": 1765152000,
-          "c": 947.357559
-        },
         {
           "t": 1765238400,
           "c": 942.240429
@@ -6266,7 +6246,11 @@
         },
         {
           "t": 1796688000,
-          "c": 819.200039
+          "c": 818.122005
+        },
+        {
+          "t": 1796774400,
+          "c": 818.099976
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -6278,25 +6262,21 @@
       "symbol": "EURKRW=X",
       "name": "EUR/KRW",
       "currency": "KRW",
-      "price": 1433.09997559,
-      "previous_close": 1424.56005859,
-      "previous_close_date": "2026-12-07",
+      "price": 1432.69995117,
+      "previous_close": 1425.22998047,
+      "previous_close_date": "2026-12-08",
       "previous_close_source": "previous_completed_daily_close",
-      "change": 8.53991699,
-      "change_pct": 0.599477,
+      "change": 7.4699707,
+      "change_pct": 0.524124,
       "high_52w": 1807.42004395,
       "low_52w": 1417.52001953,
-      "from_52w_high_pct": -20.710187,
+      "from_52w_high_pct": -20.732319,
       "ytd_base_price": 1688.98999023,
       "ytd_base_date": "2025-12-31",
-      "ytd_price_return_pct": -15.150475,
-      "market_time": "2026-12-08T15:48:12Z",
+      "ytd_price_return_pct": -15.17416,
+      "market_time": "2026-12-09T01:28:09Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
-        {
-          "t": 1765152000,
-          "c": 1711.81005859
-        },
         {
           "t": 1765238400,
           "c": 1709.05004883
@@ -7331,7 +7311,11 @@
         },
         {
           "t": 1796688000,
-          "c": 1433.09997559
+          "c": 1425.22998047
+        },
+        {
+          "t": 1796774400,
+          "c": 1432.69995117
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -7341,30 +7325,30 @@
   "fund_metrics": {
     "VOO": {
       "ok": true,
-      "pe_ttm": 22.4,
+      "pe_ttm": 22.5,
       "yield_pct": 1.1,
       "expense_ratio_pct": 0.03,
-      "fetched_at": "2026-12-08T15:52:42Z",
+      "fetched_at": "2026-12-09T01:31:31Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
     },
     "QQQM": {
       "ok": true,
-      "pe_ttm": 26.62,
+      "pe_ttm": 24.44,
       "yield_pct": 0.49,
       "expense_ratio_pct": 0.15,
-      "fetched_at": "2026-12-08T15:52:43Z",
+      "fetched_at": "2026-12-09T01:31:32Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
     },
     "SCHD": {
       "ok": true,
-      "pe_ttm": 19.09,
+      "pe_ttm": 19.18,
       "yield_pct": 2.98,
       "expense_ratio_pct": 0.06,
-      "fetched_at": "2026-12-08T15:52:43Z",
+      "fetched_at": "2026-12-09T01:31:32Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
