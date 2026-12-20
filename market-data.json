@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T15:43:36Z",
+  "generated_at": "2026-12-20T19:36:51Z",
   "refresh_policy": "GitHub Actions target cadence 5 minutes. GitHub scheduled runs can be delayed; UI marks ETF/FX quotes stale when their market timestamp exceeds 15 minutes.",
   "dynamic_source_note": "Yahoo Finance chart endpoint is an unofficial market-data source and may be delayed or unavailable. Daily change uses the previous completed daily close; YTD uses the previous calendar year's final close. VIX is separately labeled because the public Yahoo/Cboe value can itself be delayed around 15 minutes.",
   "quotes": {
@@ -5189,8 +5189,8 @@
           "c": 1338.80004883
         },
         {
-          "t": 1797737432,
-          "c": 1347.0
+          "t": 1797788739,
+          "c": 1344.35998535
         }
       ],
       "source": "Yahoo Finance chart endpoint",
