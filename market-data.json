@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T18:26:10Z",
+  "generated_at": "2027-01-01T23:58:07Z",
   "refresh_policy": "GitHub Actions target cadence 5 minutes. GitHub scheduled runs can be delayed; UI marks ETF/FX quotes stale when their market timestamp exceeds 15 minutes.",
   "dynamic_source_note": "Yahoo Finance chart endpoint is an unofficial market-data source and may be delayed or unavailable. Daily change uses the previous completed daily close; YTD uses the previous calendar year's final close. VIX is separately labeled because the public Yahoo/Cboe value can itself be delayed around 15 minutes.",
   "quotes": {
@@ -3093,19 +3093,19 @@
       "symbol": "^VIX",
       "name": "CBOE Volatility Index",
       "currency": "USD",
-      "price": 17.69000053,
+      "price": 17.68000031,
       "previous_close": 16.81999969,
       "previous_close_date": "2026-12-30",
       "previous_close_source": "previous_completed_daily_close",
-      "change": 0.87000084,
-      "change_pct": 5.172419,
+      "change": 0.86000061,
+      "change_pct": 5.112964,
       "high_52w": 40.02999878,
       "low_52w": 13.80000019,
-      "from_52w_high_pct": -55.808141,
+      "from_52w_high_pct": -55.833123,
       "ytd_base_price": null,
       "ytd_base_date": null,
       "ytd_price_return_pct": null,
-      "market_time": "2026-12-31T21:15:00Z",
+      "market_time": "2026-12-31T21:10:00Z",
       "exchange_timezone": "America/Chicago",
       "history_1y": [
         {
