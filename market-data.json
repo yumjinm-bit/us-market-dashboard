@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T10:28:20Z",
+  "generated_at": "2027-01-01T18:26:10Z",
   "refresh_policy": "GitHub Actions target cadence 5 minutes. GitHub scheduled runs can be delayed; UI marks ETF/FX quotes stale when their market timestamp exceeds 15 minutes.",
   "dynamic_source_note": "Yahoo Finance chart endpoint is an unofficial market-data source and may be delayed or unavailable. Daily change uses the previous completed daily close; YTD uses the previous calendar year's final close. VIX is separately labeled because the public Yahoo/Cboe value can itself be delayed around 15 minutes.",
   "quotes": {
@@ -4145,7 +4145,7 @@
       "ytd_base_price": 1333.60998535,
       "ytd_base_date": "2026-12-31",
       "ytd_price_return_pct": -0.510639,
-      "market_time": "2027-01-01T08:30:53Z",
+      "market_time": "2027-01-01T10:30:20Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
         {
@@ -5209,7 +5209,7 @@
       "ytd_base_price": 821.04826,
       "ytd_base_date": "2026-12-31",
       "ytd_price_return_pct": -0.968068,
-      "market_time": "2027-01-01T09:00:44Z",
+      "market_time": "2027-01-01T10:55:41Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
         {
@@ -7328,7 +7328,7 @@
       "pe_ttm": 21.95,
       "yield_pct": 1.1,
       "expense_ratio_pct": 0.03,
-      "fetched_at": "2027-01-01T10:28:20Z",
+      "fetched_at": "2027-01-01T18:26:09Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
@@ -7338,7 +7338,7 @@
       "pe_ttm": 24.92,
       "yield_pct": 0.49,
       "expense_ratio_pct": 0.15,
-      "fetched_at": "2027-01-01T10:28:20Z",
+      "fetched_at": "2027-01-01T18:26:10Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
@@ -7348,7 +7348,7 @@
       "pe_ttm": 18.62,
       "yield_pct": 2.98,
       "expense_ratio_pct": 0.06,
-      "fetched_at": "2027-01-01T10:28:20Z",
+      "fetched_at": "2027-01-01T18:26:10Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
