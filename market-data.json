@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-01T23:58:07Z",
+  "generated_at": "2027-01-02T05:30:02Z",
   "refresh_policy": "GitHub Actions target cadence 5 minutes. GitHub scheduled runs can be delayed; UI marks ETF/FX quotes stale when their market timestamp exceeds 15 minutes.",
   "dynamic_source_note": "Yahoo Finance chart endpoint is an unofficial market-data source and may be delayed or unavailable. Daily change uses the previous completed daily close; YTD uses the previous calendar year's final close. VIX is separately labeled because the public Yahoo/Cboe value can itself be delayed around 15 minutes.",
   "quotes": {
@@ -4145,7 +4145,7 @@
       "ytd_base_price": 1333.60998535,
       "ytd_base_date": "2026-12-31",
       "ytd_price_return_pct": -0.510639,
-      "market_time": "2027-01-01T10:30:20Z",
+      "market_time": "2027-01-01T10:30:00Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
         {
@@ -5185,7 +5185,7 @@
           "c": 1333.60998535
         },
         {
-          "t": 1798761600,
+          "t": 1798860632,
           "c": 1326.80004883
         }
       ],
@@ -5209,7 +5209,7 @@
       "ytd_base_price": 821.04826,
       "ytd_base_date": "2026-12-31",
       "ytd_price_return_pct": -0.968068,
-      "market_time": "2027-01-01T10:55:41Z",
+      "market_time": "2027-01-01T10:55:00Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
         {
@@ -6247,10 +6247,6 @@
         {
           "t": 1798675200,
           "c": 821.04826
-        },
-        {
-          "t": 1798761600,
-          "c": 813.099957
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -6274,7 +6270,7 @@
       "ytd_base_price": 1412.18994141,
       "ytd_base_date": "2026-12-31",
       "ytd_price_return_pct": -1.004818,
-      "market_time": "2027-01-01T04:30:45Z",
+      "market_time": "2027-01-01T04:30:00Z",
       "exchange_timezone": "Europe/London",
       "history_1y": [
         {
@@ -7312,10 +7308,6 @@
         {
           "t": 1798675200,
           "c": 1412.18994141
-        },
-        {
-          "t": 1798761600,
-          "c": 1398.0
         }
       ],
       "source": "Yahoo Finance chart endpoint",
@@ -7328,27 +7320,27 @@
       "pe_ttm": 21.95,
       "yield_pct": 1.1,
       "expense_ratio_pct": 0.03,
-      "fetched_at": "2027-01-01T18:26:09Z",
+      "fetched_at": "2027-01-02T05:30:02Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
     },
     "QQQM": {
       "ok": true,
-      "pe_ttm": 24.92,
+      "pe_ttm": 27.29,
       "yield_pct": 0.49,
       "expense_ratio_pct": 0.15,
-      "fetched_at": "2027-01-01T18:26:10Z",
+      "fetched_at": "2027-01-02T05:30:02Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
     },
     "SCHD": {
       "ok": true,
-      "pe_ttm": 18.62,
+      "pe_ttm": 18.57,
       "yield_pct": 2.98,
       "expense_ratio_pct": 0.06,
-      "fetched_at": "2027-01-01T18:26:10Z",
+      "fetched_at": "2027-01-02T05:30:02Z",
       "source": "Yahoo Finance ETF summary page",
       "source_class": "unofficial_fundamentals",
       "definition_note": "P/E Ratio (TTM), Yield, Expense Ratio (net) as published by Yahoo Finance; issuer methodology may differ."
